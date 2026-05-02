@@ -1,0 +1,17 @@
+{
+  "name": "RTI 2026 Register Pro",
+  "short_name": "RTI 2026",
+  "description": "RTI आवेदन ट्रैक करने का ऐप",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1a237e",
+  "theme_color": "#1a237e",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='80' fill='%231a237e'/><rect x='56' y='56' width='400' height='400' rx='40' fill='white'/><text x='256' y='340' font-size='220' text-anchor='middle' fill='%231a237e' font-family='Arial' font-weight='700'>RTI</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
